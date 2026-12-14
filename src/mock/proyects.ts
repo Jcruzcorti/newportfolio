@@ -11,7 +11,7 @@ export const proyects = [
     {
         id:'1',
         tittle:'QUIEN JUEGA HOY',
-        description:"Football sports schedule exclusively, with the purpose of informing about today's and tomorrow's matches, with argentinian schedule. I used Next js and Material UI, consuming football API",
+        description:"Football sports schedule exclusively, with the purpose of informing about today's and tomorrow's matches. I used Next js 16, TypeScript, Tailwind CSS, and Shadcn, consuming football API",
         url:'https://quienjuegahoy.vercel.app/',
         img:'/img/quienjuegahoy.png'      
     },
