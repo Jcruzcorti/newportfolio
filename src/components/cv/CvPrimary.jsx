@@ -5,7 +5,7 @@ import ArrowDropDownSharpIcon from "@mui/icons-material/ArrowDropDownSharp";
 const experience = [
   {
     id: 0,
-    tittle: "Full Stack Developer — RotoGPT (Reefinery, Inc.). Remote (US). Mar 2024 – Present",
+    tittle: "Full Stack Developer — RotoGPT (Reefinery, Inc.). Remote (US). Mar 2024 – Dec 2026",
   },
 
   {
